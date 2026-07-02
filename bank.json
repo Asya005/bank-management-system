@@ -1,0 +1,26 @@
+[
+    {
+        "owner": "Ani",
+        "id": "A1",
+        "balance": 1500,
+        "type": "SavingsAccount"
+    },
+    {
+        "owner": "Aram",
+        "id": "A2",
+        "balance": 800,
+        "type": "CheckingAccount"
+    },
+    {
+        "owner": "Maria",
+        "id": "A3",
+        "balance": 1200,
+        "type": "SavingsAccount"
+    },
+    {
+        "owner": "David",
+        "id": "A4",
+        "balance": 500,
+        "type": "CheckingAccount"
+    }
+]
